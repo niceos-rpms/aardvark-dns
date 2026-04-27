@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/aardvark-dns"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND MIT AND Zlib"
+          }
+        }
+      ],
+      "name": "aardvark-dns",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "aardvark-dns"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.17.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b5f5135c60a804f49587906aa2cd3a44a60f23f03c2c1b1d0fd8a4683a26de4b"
+        }
+      ],
+      "purl": "pkg:rpm/aardvark-dns@1.17.0-1?epoch=1",
+      "type": "library",
+      "version": "1.17.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42556bf547c435a8f0ccb586b4f5000da3106a58c26f82e22d9db81ee5bd7eb2"
+        }
+      ],
+      "name": "v1.17.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v1.17.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dcfad0419e30124fcb33aa9583c27cd12f2e11b2c67f118fcc54b68d1bed4dde"
+        }
+      ],
+      "name": "aardvark-dns-v1.17.0-vendor.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "aardvark-dns-v1.17.0-vendor.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/aardvark-dns"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND MIT AND Zlib"
+          }
+        }
+      ],
+      "name": "aardvark-dns",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "aardvark-dns"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.17.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b5f5135c60a804f49587906aa2cd3a44a60f23f03c2c1b1d0fd8a4683a26de4b"
+        }
+      ],
+      "purl": "pkg:rpm/aardvark-dns@1.17.0-1?epoch=1",
+      "type": "library",
+      "version": "1.17.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

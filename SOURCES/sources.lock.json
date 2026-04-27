@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "v1.17.0.tar.gz",
+      "gost12": "8592f02d7ac20e6259f34896c2afffc6d8663bbf70a2f7f4ae9b075f4b9b82ab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v1.17.0.tar.gz",
+      "remote_url": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz",
+      "sha256": "42556bf547c435a8f0ccb586b4f5000da3106a58c26f82e22d9db81ee5bd7eb2",
+      "size": 67984,
+      "token": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz",
+      "wanted": "v1.17.0.tar.gz"
+    },
+    {
+      "dst_name": "aardvark-dns-v1.17.0-vendor.tar.gz",
+      "gost12": "4a39c3fe94bc56ca6b7514f1ab3c773bf85f7d7020097af54d3e8704899cab35",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "aardvark-dns-v1.17.0-vendor.tar.gz",
+      "remote_url": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz",
+      "sha256": "dcfad0419e30124fcb33aa9583c27cd12f2e11b2c67f118fcc54b68d1bed4dde",
+      "size": 10267613,
+      "token": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz",
+      "wanted": "aardvark-dns-v1.17.0-vendor.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "aardvark-dns",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:1.17.0-1",
+    "name": "aardvark-dns",
+    "release": "1",
+    "version": "1.17.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "aardvark-dns.spec",
+    "gost12": "df608633515db09048905c349fc76355cb6e8458504307ff43f249f88f58b029",
+    "preprocessed_sha256": "c2955e285f4c16f06c11eda9a3088f4238634e5d692b7e1be356dc916ec9e5df",
+    "sha256": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
+  }
+}

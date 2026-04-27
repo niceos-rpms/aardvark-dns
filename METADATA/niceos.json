@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:containers:aardvark-dns:*:*:*:*:*:*:*:*",
+      "reason": "github containers/aardvark-dns"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:aardvark-dns:aardvark-dns:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cargo",
+      "git",
+      "make"
+    ],
+    "Requires": [
+      "aardvark-dns = 1:1.17.0-1",
+      "bats",
+      "bind-utils",
+      "dnsmasq",
+      "jq",
+      "netavark",
+      "nmap-ncat"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/aardvark-dns@1.17.0-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b5f5135c60a804f49587906aa2cd3a44a60f23f03c2c1b1d0fd8a4683a26de4b",
+  "metadata_format": 2,
+  "package_dir": "aardvark-dns",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/aardvark-dns.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v1.17.0.tar.gz",
+        "gost12": "8592f02d7ac20e6259f34896c2afffc6d8663bbf70a2f7f4ae9b075f4b9b82ab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v1.17.0.tar.gz",
+        "remote_url": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz",
+        "sha256": "42556bf547c435a8f0ccb586b4f5000da3106a58c26f82e22d9db81ee5bd7eb2",
+        "size": 67984,
+        "token": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz",
+        "wanted": "v1.17.0.tar.gz"
+      },
+      {
+        "dst_name": "aardvark-dns-v1.17.0-vendor.tar.gz",
+        "gost12": "4a39c3fe94bc56ca6b7514f1ab3c773bf85f7d7020097af54d3e8704899cab35",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "aardvark-dns-v1.17.0-vendor.tar.gz",
+        "remote_url": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz",
+        "sha256": "dcfad0419e30124fcb33aa9583c27cd12f2e11b2c67f118fcc54b68d1bed4dde",
+        "size": 10267613,
+        "token": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz",
+        "wanted": "aardvark-dns-v1.17.0-vendor.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:1.17.0-1",
+    "gost12": "df608633515db09048905c349fc76355cb6e8458504307ff43f249f88f58b029",
+    "license": "Apache-2.0 AND MIT AND Zlib",
+    "name_tag": "aardvark-dns",
+    "preprocessed_sha256": "c2955e285f4c16f06c11eda9a3088f4238634e5d692b7e1be356dc916ec9e5df",
+    "release": "1",
+    "sha256": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3",
+    "summary": "Authoritative DNS server for A/AAAA container records",
+    "url": "https://github.com/containers/aardvark-dns",
+    "version": "1.17.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "containers/aardvark-dns"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
