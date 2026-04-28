@@ -19,8 +19,8 @@ ExclusiveArch:  aarch64 ppc64le s390x x86_64
 
 # RU: Исходники и «вендор» для офлайн-сборки.
 # EN: Sources and vendored dependencies for offline builds.
-Source0:        %{url}/archive/v%{version}.tar.gz
-Source1:        %{url}/releases/download/v%{version}/%{name}-v%{version}-vendor.tar.gz
+Source0:        https://github.com/containers/aardvark-dns/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
+Source1:        https://github.com/containers/aardvark-dns/releases/download/v%{version}/aardvark-dns-v%{version}-vendor.tar.gz
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
