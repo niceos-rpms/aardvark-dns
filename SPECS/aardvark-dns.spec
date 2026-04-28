@@ -8,7 +8,7 @@
 
 Name:           aardvark-dns
 Epoch:          1
-Version:        1.17.0
+Version:        1.17.1
 Release:        1%{?dist}
 Summary:        Authoritative DNS server for A/AAAA container records
 Summary(ru):    Авторитативный DNS-сервер для A/AAAA записей контейнеров
@@ -118,5 +118,10 @@ export CARGO_HOME=%{_builddir}/.cargo_home
 %{_datadir}/%{name}/test
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 1.17.1-1
+- EN: - Update aardvark-dns to 1.17.1 to fix CVE-2026-35406 (infinite loop on malformed TCP packets)
+- RU: - Обновление aardvark-dns до 1.17.1 для исправления CVE-2026-35406 (бесконечный цикл при получении некорректных TCP-пакетов)
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.15.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
