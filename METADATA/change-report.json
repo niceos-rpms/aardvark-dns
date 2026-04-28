@@ -1,5 +1,12 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:aardvark-dns-1.17.1.tar.gz",
+    "source_added:aardvark-dns-v1.17.1-vendor.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "aardvark-dns",
     "package_fields": {
@@ -9,8 +16,8 @@
         "old": "1"
       },
       "evr": {
-        "changed": false,
-        "new": "1:1.17.0-1",
+        "changed": true,
+        "new": "1:1.17.1-1",
         "old": "1:1.17.0-1"
       },
       "name": {
@@ -24,29 +31,32 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "1.17.0",
+        "changed": true,
+        "new": "1.17.1",
         "old": "1.17.0"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "aardvark-dns-1.17.1.tar.gz",
+        "aardvark-dns-v1.17.1-vendor.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 2,
       "old_total": 2,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "aardvark-dns-v1.17.0-vendor.tar.gz",
         "v1.17.0.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3",
+      "changed_vs_lock": true,
+      "dst_sha256": "0177bcd767edc5f889dfc2101a74c4ddd1a77bfe6d0dfc48e96aeb3388d650f0",
       "exists_in_core": true,
-      "new_sha256": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3",
+      "new_sha256": "0177bcd767edc5f889dfc2101a74c4ddd1a77bfe6d0dfc48e96aeb3388d650f0",
       "old_lock_sha256": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
     },
     "spec_file": "aardvark-dns.spec",
@@ -60,5 +70,5 @@
   },
   "mode": "update",
   "package": "aardvark-dns",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T145020Z"
 }

@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:1.17.0-1"
+          "value": "1:1.17.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
+          "value": "0177bcd767edc5f889dfc2101a74c4ddd1a77bfe6d0dfc48e96aeb3388d650f0"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b5f5135c60a804f49587906aa2cd3a44a60f23f03c2c1b1d0fd8a4683a26de4b"
+          "value": "eb2cadff4b48f2fc028188acbebf2aaca81e3c7c64a19ce34e5464f7c00e9009"
         }
       ],
-      "purl": "pkg:rpm/aardvark-dns@1.17.0-1?epoch=1",
+      "purl": "pkg:rpm/aardvark-dns@1.17.1-1?epoch=1",
       "type": "library",
-      "version": "1.17.0-1"
+      "version": "1.17.1-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "42556bf547c435a8f0ccb586b4f5000da3106a58c26f82e22d9db81ee5bd7eb2"
+          "content": "25b39bfad079a03862825b2f9db8b71b82fc80aad5552a9c76ea912edc9b889e"
         }
       ],
-      "name": "v1.17.0.tar.gz",
+      "name": "aardvark-dns-1.17.1.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/containers/aardvark-dns/archive/v1.17.0.tar.gz"
+          "value": "https://github.com/containers/aardvark-dns/archive/refs/tags/v1.17.1.tar.gz#aardvark-dns-1.17.1.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "v1.17.0.tar.gz"
+          "value": "aardvark-dns-1.17.1.tar.gz"
         }
       ],
       "type": "file"
@@ -70,10 +70,10 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "dcfad0419e30124fcb33aa9583c27cd12f2e11b2c67f118fcc54b68d1bed4dde"
+          "content": "009198f042f150d42025c8a0456bb7a98293c9deeb012d37b2d364f44e52288f"
         }
       ],
-      "name": "aardvark-dns-v1.17.0-vendor.tar.gz",
+      "name": "aardvark-dns-v1.17.1-vendor.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -85,11 +85,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/containers/aardvark-dns/releases/download/v1.17.0/aardvark-dns-v1.17.0-vendor.tar.gz"
+          "value": "https://github.com/containers/aardvark-dns/releases/download/v1.17.1/aardvark-dns-v1.17.1-vendor.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "aardvark-dns-v1.17.0-vendor.tar.gz"
+          "value": "aardvark-dns-v1.17.1-vendor.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:1.17.0-1"
+          "value": "1:1.17.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "51c17960fd732d87798b9a9f530c0084fd408c757a2a7378515371494bb3a5d3"
+          "value": "0177bcd767edc5f889dfc2101a74c4ddd1a77bfe6d0dfc48e96aeb3388d650f0"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b5f5135c60a804f49587906aa2cd3a44a60f23f03c2c1b1d0fd8a4683a26de4b"
+          "value": "eb2cadff4b48f2fc028188acbebf2aaca81e3c7c64a19ce34e5464f7c00e9009"
         }
       ],
-      "purl": "pkg:rpm/aardvark-dns@1.17.0-1?epoch=1",
+      "purl": "pkg:rpm/aardvark-dns@1.17.1-1?epoch=1",
       "type": "library",
-      "version": "1.17.0-1"
+      "version": "1.17.1-1"
     },
     "tools": [
       {
